@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:01,000
+aerial view of a road in the middle of a forest
+
+2
+00:00:01,000 --> 00:00:02,000
+aerial view of a road winding through a forest with a car driving on it
+
+3
+00:00:02,000 --> 00:00:05,000
+aerial view of a road in the middle of a forest
+
+4
+00:00:05,000 --> 00:00:06,000
+aerial view of a road winding through a forest with a car driving on it
+
